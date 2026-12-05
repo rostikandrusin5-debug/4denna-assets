@@ -1,0 +1,25 @@
+4DENNA asset sources
+=====================
+
+metal.jpg       Dark grey stainless steel, heavily scratched, seamless
+                https://commons.wikimedia.org/wiki/File:Dark_grey_stainless_steel_heavily_scratched_worn_seamless_metal_surface_texture.jpg
+
+rust.jpg        Free Texture Rusty Metal (22819579)
+                https://commons.wikimedia.org/wiki/File:Free_Texture_Rusty_Metal_(22819579).jpeg
+
+rust-streaks.jpg Super Crusty Rusty Grunge Metal Texture (6648570341)
+                https://commons.wikimedia.org/wiki/File:Super_Crusty_Rusty_Grunge_Metal_Texture_(6648570341).jpg
+
+wall.jpg        41 Grunge style urban wall background - dirty peeled posters on rusty metal gate
+                https://commons.wikimedia.org/wiki/File:41_Grunge_style_urban_wall_background_-_dirty_peeled_posters_on_rusty_metal_gate.jpg
+
+flesh.jpg       DFC 1757 Close-up of freshly sliced raw beef kidneys
+                https://commons.wikimedia.org/wiki/File:DFC_1757_Close-up_of_freshly_sliced_raw_beef_kidneys_piled_together_showing_the_deep_red_flesh_and_glossy_surfaces.jpg
+
+paper.jpg       Old Paper texture
+                https://commons.wikimedia.org/wiki/File:Old_Paper_texture.jpg
+
+peel.jpg        Grunge 328-15 (5567892094)
+                https://commons.wikimedia.org/wiki/File:Grunge_328-15_(5567892094).jpg
+
+Files are 330 px Wikimedia thumbnails, intentionally low resolution.
